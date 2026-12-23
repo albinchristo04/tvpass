@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T05:33:27.176558Z",
+  "last_updated": "2026-12-23T22:45:04.878692Z",
   "total_channels": 555,
   "working_channels": 0,
   "channels": [
@@ -12,7 +12,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:18.887752Z"
+      "last_checked": "2026-12-23T22:44:56.765349Z"
     },
     {
       "duration": -1,
@@ -23,7 +23,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:51.514058Z"
+      "last_checked": "2026-12-23T22:43:30.658011Z"
     },
     {
       "duration": -1,
@@ -34,7 +34,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:50.972169Z"
+      "last_checked": "2026-12-23T22:43:30.147215Z"
     },
     {
       "duration": -1,
@@ -45,7 +45,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:19.409264Z"
+      "last_checked": "2026-12-23T22:44:57.270843Z"
     },
     {
       "duration": -1,
@@ -56,7 +56,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:52.587560Z"
+      "last_checked": "2026-12-23T22:43:31.782010Z"
     },
     {
       "duration": -1,
@@ -67,7 +67,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:52.071961Z"
+      "last_checked": "2026-12-23T22:43:31.240131Z"
     },
     {
       "duration": -1,
@@ -78,7 +78,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:20.444261Z"
+      "last_checked": "2026-12-23T22:44:58.282300Z"
     },
     {
       "duration": -1,
@@ -89,7 +89,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:54.723005Z"
+      "last_checked": "2026-12-23T22:43:33.907972Z"
     },
     {
       "duration": -1,
@@ -100,7 +100,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:54.194730Z"
+      "last_checked": "2026-12-23T22:43:33.336783Z"
     },
     {
       "duration": -1,
@@ -111,7 +111,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:21.491999Z"
+      "last_checked": "2026-12-23T22:44:59.302467Z"
     },
     {
       "duration": -1,
@@ -122,7 +122,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:56.877362Z"
+      "last_checked": "2026-12-23T22:43:35.943891Z"
     },
     {
       "duration": -1,
@@ -133,7 +133,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:56.351990Z"
+      "last_checked": "2026-12-23T22:43:35.436399Z"
     },
     {
       "duration": -1,
@@ -144,7 +144,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:20.968144Z"
+      "last_checked": "2026-12-23T22:44:58.788342Z"
     },
     {
       "duration": -1,
@@ -155,7 +155,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:55.751628Z"
+      "last_checked": "2026-12-23T22:43:34.927063Z"
     },
     {
       "duration": -1,
@@ -166,7 +166,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:55.234528Z"
+      "last_checked": "2026-12-23T22:43:34.418651Z"
     },
     {
       "duration": -1,
@@ -177,7 +177,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:22.011864Z"
+      "last_checked": "2026-12-23T22:44:59.810978Z"
     },
     {
       "duration": -1,
@@ -188,7 +188,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:57.939144Z"
+      "last_checked": "2026-12-23T22:43:37.017764Z"
     },
     {
       "duration": -1,
@@ -199,7 +199,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:57.431281Z"
+      "last_checked": "2026-12-23T22:43:36.451774Z"
     },
     {
       "duration": -1,
@@ -210,7 +210,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:22.526235Z"
+      "last_checked": "2026-12-23T22:45:00.318348Z"
     },
     {
       "duration": -1,
@@ -221,7 +221,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:58.958514Z"
+      "last_checked": "2026-12-23T22:43:38.099981Z"
     },
     {
       "duration": -1,
@@ -232,7 +232,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:58.449087Z"
+      "last_checked": "2026-12-23T22:43:37.525998Z"
     },
     {
       "duration": -1,
@@ -243,7 +243,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:23.050138Z"
+      "last_checked": "2026-12-23T22:45:00.824164Z"
     },
     {
       "duration": -1,
@@ -254,7 +254,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:00.000111Z"
+      "last_checked": "2026-12-23T22:43:39.258785Z"
     },
     {
       "duration": -1,
@@ -265,7 +265,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:59.468074Z"
+      "last_checked": "2026-12-23T22:43:38.671643Z"
     },
     {
       "duration": -1,
@@ -276,7 +276,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:23.567849Z"
+      "last_checked": "2026-12-23T22:45:01.334401Z"
     },
     {
       "duration": -1,
@@ -287,7 +287,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:01.029676Z"
+      "last_checked": "2026-12-23T22:43:40.301698Z"
     },
     {
       "duration": -1,
@@ -298,7 +298,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:00.510579Z"
+      "last_checked": "2026-12-23T22:43:39.765143Z"
     },
     {
       "duration": -1,
@@ -309,7 +309,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:24.082413Z"
+      "last_checked": "2026-12-23T22:45:01.842002Z"
     },
     {
       "duration": -1,
@@ -320,7 +320,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:02.081131Z"
+      "last_checked": "2026-12-23T22:43:41.381671Z"
     },
     {
       "duration": -1,
@@ -331,7 +331,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:01.565585Z"
+      "last_checked": "2026-12-23T22:43:40.874061Z"
     },
     {
       "duration": -1,
@@ -342,7 +342,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:24.593055Z"
+      "last_checked": "2026-12-23T22:45:02.348564Z"
     },
     {
       "duration": -1,
@@ -353,7 +353,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:03.122291Z"
+      "last_checked": "2026-12-23T22:43:42.396287Z"
     },
     {
       "duration": -1,
@@ -364,7 +364,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:02.600917Z"
+      "last_checked": "2026-12-23T22:43:41.889595Z"
     },
     {
       "duration": -1,
@@ -375,7 +375,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:25.119774Z"
+      "last_checked": "2026-12-23T22:45:02.855474Z"
     },
     {
       "duration": -1,
@@ -386,7 +386,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:04.162420Z"
+      "last_checked": "2026-12-23T22:43:43.412046Z"
     },
     {
       "duration": -1,
@@ -397,7 +397,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:03.644939Z"
+      "last_checked": "2026-12-23T22:43:42.903906Z"
     },
     {
       "duration": -1,
@@ -408,7 +408,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:25.641256Z"
+      "last_checked": "2026-12-23T22:45:03.362431Z"
     },
     {
       "duration": -1,
@@ -419,7 +419,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:05.193559Z"
+      "last_checked": "2026-12-23T22:43:44.427865Z"
     },
     {
       "duration": -1,
@@ -430,7 +430,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:04.672166Z"
+      "last_checked": "2026-12-23T22:43:43.920961Z"
     },
     {
       "duration": -1,
@@ -441,7 +441,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:26.157551Z"
+      "last_checked": "2026-12-23T22:45:03.868988Z"
     },
     {
       "duration": -1,
@@ -452,7 +452,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:06.232995Z"
+      "last_checked": "2026-12-23T22:43:45.444607Z"
     },
     {
       "duration": -1,
@@ -463,7 +463,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:05.725815Z"
+      "last_checked": "2026-12-23T22:43:44.935934Z"
     },
     {
       "duration": -1,
@@ -474,7 +474,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:26.674730Z"
+      "last_checked": "2026-12-23T22:45:04.377147Z"
     },
     {
       "duration": -1,
@@ -485,7 +485,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:07.273647Z"
+      "last_checked": "2026-12-23T22:43:46.457698Z"
     },
     {
       "duration": -1,
@@ -496,7 +496,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:06.752885Z"
+      "last_checked": "2026-12-23T22:43:45.951623Z"
     },
     {
       "duration": -1,
@@ -507,7 +507,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:50.972331Z"
+      "last_checked": "2026-12-23T22:43:30.147168Z"
     },
     {
       "duration": -1,
@@ -518,7 +518,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:51.513962Z"
+      "last_checked": "2026-12-23T22:43:30.658115Z"
     },
     {
       "duration": -1,
@@ -529,7 +529,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:09.331597Z"
+      "last_checked": "2026-12-23T22:43:48.494061Z"
     },
     {
       "duration": -1,
@@ -540,7 +540,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:08.820923Z"
+      "last_checked": "2026-12-23T22:43:47.985274Z"
     },
     {
       "duration": -1,
@@ -551,7 +551,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:08.296796Z"
+      "last_checked": "2026-12-23T22:43:47.474441Z"
     },
     {
       "duration": -1,
@@ -562,7 +562,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:07.784002Z"
+      "last_checked": "2026-12-23T22:43:46.966389Z"
     },
     {
       "duration": -1,
@@ -573,7 +573,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:52.587692Z"
+      "last_checked": "2026-12-23T22:43:31.782185Z"
     },
     {
       "duration": -1,
@@ -584,7 +584,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:11.390312Z"
+      "last_checked": "2026-12-23T22:43:50.533572Z"
     },
     {
       "duration": -1,
@@ -595,7 +595,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:10.870564Z"
+      "last_checked": "2026-12-23T22:43:50.026377Z"
     },
     {
       "duration": -1,
@@ -606,7 +606,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:53.644243Z"
+      "last_checked": "2026-12-23T22:43:32.827981Z"
     },
     {
       "duration": -1,
@@ -617,7 +617,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:13.453010Z"
+      "last_checked": "2026-12-23T22:43:52.564910Z"
     },
     {
       "duration": -1,
@@ -628,7 +628,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:12.946454Z"
+      "last_checked": "2026-12-23T22:43:52.057147Z"
     },
     {
       "duration": -1,
@@ -639,7 +639,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:55.234419Z"
+      "last_checked": "2026-12-23T22:43:34.418740Z"
     },
     {
       "duration": -1,
@@ -650,7 +650,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:16.572006Z"
+      "last_checked": "2026-12-23T22:43:55.682344Z"
     },
     {
       "duration": -1,
@@ -661,7 +661,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:16.052308Z"
+      "last_checked": "2026-12-23T22:43:55.102140Z"
     },
     {
       "duration": -1,
@@ -672,7 +672,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:55.751454Z"
+      "last_checked": "2026-12-23T22:43:34.926978Z"
     },
     {
       "duration": -1,
@@ -683,7 +683,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:17.606971Z"
+      "last_checked": "2026-12-23T22:43:56.761943Z"
     },
     {
       "duration": -1,
@@ -694,7 +694,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:17.080681Z"
+      "last_checked": "2026-12-23T22:43:56.252164Z"
     },
     {
       "duration": -1,
@@ -705,7 +705,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:56.351699Z"
+      "last_checked": "2026-12-23T22:43:35.436533Z"
     },
     {
       "duration": -1,
@@ -716,7 +716,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:18.654718Z"
+      "last_checked": "2026-12-23T22:43:57.865795Z"
     },
     {
       "duration": -1,
@@ -727,7 +727,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:18.136880Z"
+      "last_checked": "2026-12-23T22:43:57.270635Z"
     },
     {
       "duration": -1,
@@ -738,7 +738,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:57.939041Z"
+      "last_checked": "2026-12-23T22:43:37.017888Z"
     },
     {
       "duration": -1,
@@ -749,7 +749,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:21.747001Z"
+      "last_checked": "2026-12-23T22:44:00.916881Z"
     },
     {
       "duration": -1,
@@ -760,7 +760,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:21.233912Z"
+      "last_checked": "2026-12-23T22:44:00.409686Z"
     },
     {
       "duration": -1,
@@ -771,7 +771,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:58.449008Z"
+      "last_checked": "2026-12-23T22:43:37.526088Z"
     },
     {
       "duration": -1,
@@ -782,7 +782,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:22.785283Z"
+      "last_checked": "2026-12-23T22:44:01.931201Z"
     },
     {
       "duration": -1,
@@ -793,7 +793,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:22.268323Z"
+      "last_checked": "2026-12-23T22:44:01.423958Z"
     },
     {
       "duration": -1,
@@ -804,7 +804,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:52.072095Z"
+      "last_checked": "2026-12-23T22:43:31.240233Z"
     },
     {
       "duration": -1,
@@ -815,7 +815,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:10.358502Z"
+      "last_checked": "2026-12-23T22:43:49.509497Z"
     },
     {
       "duration": -1,
@@ -826,7 +826,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:09.842898Z"
+      "last_checked": "2026-12-23T22:43:49.001675Z"
     },
     {
       "duration": -1,
@@ -837,7 +837,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:54.194597Z"
+      "last_checked": "2026-12-23T22:43:33.336869Z"
     },
     {
       "duration": -1,
@@ -848,7 +848,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:14.490547Z"
+      "last_checked": "2026-12-23T22:43:53.581576Z"
     },
     {
       "duration": -1,
@@ -859,7 +859,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:13.969545Z"
+      "last_checked": "2026-12-23T22:43:53.073394Z"
     },
     {
       "duration": -1,
@@ -870,7 +870,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:54.722787Z"
+      "last_checked": "2026-12-23T22:43:33.907879Z"
     },
     {
       "duration": -1,
@@ -881,7 +881,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:15.542279Z"
+      "last_checked": "2026-12-23T22:43:54.595582Z"
     },
     {
       "duration": -1,
@@ -892,7 +892,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:15.002942Z"
+      "last_checked": "2026-12-23T22:43:54.088540Z"
     },
     {
       "duration": -1,
@@ -903,7 +903,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:56.877500Z"
+      "last_checked": "2026-12-23T22:43:35.944092Z"
     },
     {
       "duration": -1,
@@ -914,7 +914,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:19.685778Z"
+      "last_checked": "2026-12-23T22:43:58.884162Z"
     },
     {
       "duration": -1,
@@ -925,7 +925,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:19.174120Z"
+      "last_checked": "2026-12-23T22:43:58.372890Z"
     },
     {
       "duration": -1,
@@ -936,7 +936,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:57.431190Z"
+      "last_checked": "2026-12-23T22:43:36.451973Z"
     },
     {
       "duration": -1,
@@ -947,7 +947,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:20.724903Z"
+      "last_checked": "2026-12-23T22:43:59.901215Z"
     },
     {
       "duration": -1,
@@ -958,7 +958,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:20.200582Z"
+      "last_checked": "2026-12-23T22:43:59.392948Z"
     },
     {
       "duration": -1,
@@ -969,7 +969,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:58.958645Z"
+      "last_checked": "2026-12-23T22:43:38.100087Z"
     },
     {
       "duration": -1,
@@ -980,7 +980,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:23.862949Z"
+      "last_checked": "2026-12-23T22:44:02.944284Z"
     },
     {
       "duration": -1,
@@ -991,7 +991,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:23.315438Z"
+      "last_checked": "2026-12-23T22:44:02.438989Z"
     },
     {
       "duration": -1,
@@ -1002,7 +1002,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:59.467922Z"
+      "last_checked": "2026-12-23T22:43:38.671741Z"
     },
     {
       "duration": -1,
@@ -1013,7 +1013,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:24.904567Z"
+      "last_checked": "2026-12-23T22:44:03.957340Z"
     },
     {
       "duration": -1,
@@ -1024,7 +1024,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:24.382703Z"
+      "last_checked": "2026-12-23T22:44:03.451797Z"
     },
     {
       "duration": -1,
@@ -1035,7 +1035,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:00.000192Z"
+      "last_checked": "2026-12-23T22:43:39.258875Z"
     },
     {
       "duration": -1,
@@ -1046,7 +1046,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:25.938145Z"
+      "last_checked": "2026-12-23T22:44:04.971649Z"
     },
     {
       "duration": -1,
@@ -1057,7 +1057,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:25.419263Z"
+      "last_checked": "2026-12-23T22:44:04.464494Z"
     },
     {
       "duration": -1,
@@ -1068,7 +1068,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:00.510419Z"
+      "last_checked": "2026-12-23T22:43:39.765227Z"
     },
     {
       "duration": -1,
@@ -1079,7 +1079,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:26.971644Z"
+      "last_checked": "2026-12-23T22:44:05.985666Z"
     },
     {
       "duration": -1,
@@ -1090,7 +1090,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:26.461736Z"
+      "last_checked": "2026-12-23T22:44:05.478055Z"
     },
     {
       "duration": -1,
@@ -1101,7 +1101,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:01.029580Z"
+      "last_checked": "2026-12-23T22:43:40.301614Z"
     },
     {
       "duration": -1,
@@ -1112,7 +1112,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:28.002858Z"
+      "last_checked": "2026-12-23T22:44:06.998107Z"
     },
     {
       "duration": -1,
@@ -1123,7 +1123,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:27.490448Z"
+      "last_checked": "2026-12-23T22:44:06.492530Z"
     },
     {
       "duration": -1,
@@ -1134,7 +1134,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:01.565992Z"
+      "last_checked": "2026-12-23T22:43:40.873639Z"
     },
     {
       "duration": -1,
@@ -1145,7 +1145,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:29.045907Z"
+      "last_checked": "2026-12-23T22:44:08.012212Z"
     },
     {
       "duration": -1,
@@ -1156,7 +1156,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:28.527772Z"
+      "last_checked": "2026-12-23T22:44:07.504366Z"
     },
     {
       "duration": -1,
@@ -1167,7 +1167,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:02.080905Z"
+      "last_checked": "2026-12-23T22:43:41.381758Z"
     },
     {
       "duration": -1,
@@ -1178,7 +1178,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:30.083649Z"
+      "last_checked": "2026-12-23T22:44:09.023599Z"
     },
     {
       "duration": -1,
@@ -1189,7 +1189,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:29.566704Z"
+      "last_checked": "2026-12-23T22:44:08.517830Z"
     },
     {
       "duration": -1,
@@ -1200,7 +1200,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:02.601011Z"
+      "last_checked": "2026-12-23T22:43:41.889676Z"
     },
     {
       "duration": -1,
@@ -1211,7 +1211,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:31.116251Z"
+      "last_checked": "2026-12-23T22:44:10.046087Z"
     },
     {
       "duration": -1,
@@ -1222,7 +1222,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:30.599317Z"
+      "last_checked": "2026-12-23T22:44:09.530786Z"
     },
     {
       "duration": -1,
@@ -1233,7 +1233,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:03.122426Z"
+      "last_checked": "2026-12-23T22:43:42.396389Z"
     },
     {
       "duration": -1,
@@ -1244,7 +1244,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:03.645187Z"
+      "last_checked": "2026-12-23T22:43:42.903990Z"
     },
     {
       "duration": -1,
@@ -1255,7 +1255,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:33.168634Z"
+      "last_checked": "2026-12-23T22:44:12.073158Z"
     },
     {
       "duration": -1,
@@ -1266,7 +1266,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:32.651816Z"
+      "last_checked": "2026-12-23T22:44:11.565388Z"
     },
     {
       "duration": -1,
@@ -1277,7 +1277,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:32.141779Z"
+      "last_checked": "2026-12-23T22:44:11.059909Z"
     },
     {
       "duration": -1,
@@ -1288,7 +1288,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:04.162343Z"
+      "last_checked": "2026-12-23T22:43:43.412136Z"
     },
     {
       "duration": -1,
@@ -1299,7 +1299,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:34.210509Z"
+      "last_checked": "2026-12-23T22:44:13.092530Z"
     },
     {
       "duration": -1,
@@ -1310,7 +1310,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:33.694193Z"
+      "last_checked": "2026-12-23T22:44:12.585342Z"
     },
     {
       "duration": -1,
@@ -1321,7 +1321,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:31.629630Z"
+      "last_checked": "2026-12-23T22:44:10.553073Z"
     },
     {
       "duration": -1,
@@ -1332,7 +1332,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:04.672243Z"
+      "last_checked": "2026-12-23T22:43:43.920882Z"
     },
     {
       "duration": -1,
@@ -1343,7 +1343,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:35.238935Z"
+      "last_checked": "2026-12-23T22:44:14.106300Z"
     },
     {
       "duration": -1,
@@ -1354,7 +1354,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:34.728846Z"
+      "last_checked": "2026-12-23T22:44:13.600516Z"
     },
     {
       "duration": -1,
@@ -1365,7 +1365,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:05.193297Z"
+      "last_checked": "2026-12-23T22:43:44.428031Z"
     },
     {
       "duration": -1,
@@ -1376,7 +1376,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:36.291988Z"
+      "last_checked": "2026-12-23T22:44:15.119040Z"
     },
     {
       "duration": -1,
@@ -1387,7 +1387,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:35.769449Z"
+      "last_checked": "2026-12-23T22:44:14.612127Z"
     },
     {
       "duration": -1,
@@ -1398,7 +1398,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:16.052430Z"
+      "last_checked": "2026-12-23T22:43:55.102246Z"
     },
     {
       "duration": -1,
@@ -1409,7 +1409,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:58.076904Z"
+      "last_checked": "2026-12-23T22:44:36.461638Z"
     },
     {
       "duration": -1,
@@ -1420,7 +1420,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:57.554448Z"
+      "last_checked": "2026-12-23T22:44:35.953749Z"
     },
     {
       "duration": -1,
@@ -1431,7 +1431,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:19.686266Z"
+      "last_checked": "2026-12-23T22:43:58.884525Z"
     },
     {
       "duration": -1,
@@ -1442,7 +1442,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:05.372146Z"
+      "last_checked": "2026-12-23T22:44:43.572151Z"
     },
     {
       "duration": -1,
@@ -1453,7 +1453,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:04.850423Z"
+      "last_checked": "2026-12-23T22:44:43.063944Z"
     },
     {
       "duration": -1,
@@ -1464,7 +1464,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:20.200705Z"
+      "last_checked": "2026-12-23T22:43:59.392764Z"
     },
     {
       "duration": -1,
@@ -1475,7 +1475,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:06.397483Z"
+      "last_checked": "2026-12-23T22:44:44.586878Z"
     },
     {
       "duration": -1,
@@ -1486,7 +1486,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:05.884827Z"
+      "last_checked": "2026-12-23T22:44:44.078948Z"
     },
     {
       "duration": -1,
@@ -1497,7 +1497,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:20.725078Z"
+      "last_checked": "2026-12-23T22:43:59.901049Z"
     },
     {
       "duration": -1,
@@ -1508,7 +1508,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:07.422209Z"
+      "last_checked": "2026-12-23T22:44:45.600367Z"
     },
     {
       "duration": -1,
@@ -1519,7 +1519,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:06.907033Z"
+      "last_checked": "2026-12-23T22:44:45.094450Z"
     },
     {
       "duration": -1,
@@ -1530,7 +1530,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:21.233789Z"
+      "last_checked": "2026-12-23T22:44:00.409782Z"
     },
     {
       "duration": -1,
@@ -1541,7 +1541,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:08.469007Z"
+      "last_checked": "2026-12-23T22:44:46.618422Z"
     },
     {
       "duration": -1,
@@ -1552,7 +1552,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:07.949308Z"
+      "last_checked": "2026-12-23T22:44:46.107740Z"
     },
     {
       "duration": -1,
@@ -1563,7 +1563,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:21.747226Z"
+      "last_checked": "2026-12-23T22:44:00.916986Z"
     },
     {
       "duration": -1,
@@ -1574,7 +1574,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:09.524644Z"
+      "last_checked": "2026-12-23T22:44:47.632584Z"
     },
     {
       "duration": -1,
@@ -1585,7 +1585,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:08.986263Z"
+      "last_checked": "2026-12-23T22:44:47.125079Z"
     },
     {
       "duration": -1,
@@ -1596,7 +1596,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:05.725954Z"
+      "last_checked": "2026-12-23T22:43:44.936126Z"
     },
     {
       "duration": -1,
@@ -1607,7 +1607,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:37.329722Z"
+      "last_checked": "2026-12-23T22:44:16.132240Z"
     },
     {
       "duration": -1,
@@ -1618,7 +1618,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:36.814642Z"
+      "last_checked": "2026-12-23T22:44:15.626147Z"
     },
     {
       "duration": -1,
@@ -1629,7 +1629,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:06.232790Z"
+      "last_checked": "2026-12-23T22:43:45.444444Z"
     },
     {
       "duration": -1,
@@ -1640,7 +1640,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:38.369465Z"
+      "last_checked": "2026-12-23T22:44:17.152953Z"
     },
     {
       "duration": -1,
@@ -1651,7 +1651,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:37.848512Z"
+      "last_checked": "2026-12-23T22:44:16.644969Z"
     },
     {
       "duration": -1,
@@ -1662,7 +1662,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:06.752793Z"
+      "last_checked": "2026-12-23T22:43:45.951718Z"
     },
     {
       "duration": -1,
@@ -1673,7 +1673,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:39.420005Z"
+      "last_checked": "2026-12-23T22:44:18.169121Z"
     },
     {
       "duration": -1,
@@ -1684,7 +1684,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:38.902433Z"
+      "last_checked": "2026-12-23T22:44:17.660943Z"
     },
     {
       "duration": -1,
@@ -1695,7 +1695,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:07.273404Z"
+      "last_checked": "2026-12-23T22:43:46.457779Z"
     },
     {
       "duration": -1,
@@ -1706,7 +1706,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:40.451889Z"
+      "last_checked": "2026-12-23T22:44:19.182813Z"
     },
     {
       "duration": -1,
@@ -1717,7 +1717,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:39.939336Z"
+      "last_checked": "2026-12-23T22:44:18.675574Z"
     },
     {
       "duration": -1,
@@ -1728,7 +1728,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:07.784098Z"
+      "last_checked": "2026-12-23T22:43:46.966261Z"
     },
     {
       "duration": -1,
@@ -1739,7 +1739,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:41.493792Z"
+      "last_checked": "2026-12-23T22:44:20.196970Z"
     },
     {
       "duration": -1,
@@ -1750,7 +1750,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:40.973564Z"
+      "last_checked": "2026-12-23T22:44:19.689912Z"
     },
     {
       "duration": -1,
@@ -1761,7 +1761,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:08.297403Z"
+      "last_checked": "2026-12-23T22:43:47.474050Z"
     },
     {
       "duration": -1,
@@ -1772,7 +1772,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:42.534503Z"
+      "last_checked": "2026-12-23T22:44:21.225535Z"
     },
     {
       "duration": -1,
@@ -1783,7 +1783,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:42.017056Z"
+      "last_checked": "2026-12-23T22:44:20.706009Z"
     },
     {
       "duration": -1,
@@ -1794,7 +1794,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:08.821159Z"
+      "last_checked": "2026-12-23T22:43:47.985087Z"
     },
     {
       "duration": -1,
@@ -1805,7 +1805,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:43.565888Z"
+      "last_checked": "2026-12-23T22:44:22.240972Z"
     },
     {
       "duration": -1,
@@ -1816,7 +1816,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:43.056930Z"
+      "last_checked": "2026-12-23T22:44:21.733232Z"
     },
     {
       "duration": -1,
@@ -1827,7 +1827,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:09.331804Z"
+      "last_checked": "2026-12-23T22:43:48.493968Z"
     },
     {
       "duration": -1,
@@ -1838,7 +1838,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:44.601818Z"
+      "last_checked": "2026-12-23T22:44:23.256526Z"
     },
     {
       "duration": -1,
@@ -1849,7 +1849,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:44.078708Z"
+      "last_checked": "2026-12-23T22:44:22.748057Z"
     },
     {
       "duration": -1,
@@ -1860,7 +1860,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:09.842956Z"
+      "last_checked": "2026-12-23T22:43:49.001573Z"
     },
     {
       "duration": -1,
@@ -1871,7 +1871,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:45.647693Z"
+      "last_checked": "2026-12-23T22:44:24.272808Z"
     },
     {
       "duration": -1,
@@ -1882,7 +1882,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:45.126639Z"
+      "last_checked": "2026-12-23T22:44:23.764429Z"
     },
     {
       "duration": -1,
@@ -1893,7 +1893,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:10.358418Z"
+      "last_checked": "2026-12-23T22:43:49.509596Z"
     },
     {
       "duration": -1,
@@ -1904,7 +1904,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:46.676645Z"
+      "last_checked": "2026-12-23T22:44:25.295385Z"
     },
     {
       "duration": -1,
@@ -1915,7 +1915,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:46.158361Z"
+      "last_checked": "2026-12-23T22:44:24.789687Z"
     },
     {
       "duration": -1,
@@ -1926,7 +1926,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:10.870690Z"
+      "last_checked": "2026-12-23T22:43:50.026459Z"
     },
     {
       "duration": -1,
@@ -1937,7 +1937,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:47.715599Z"
+      "last_checked": "2026-12-23T22:44:26.312340Z"
     },
     {
       "duration": -1,
@@ -1948,7 +1948,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:47.196835Z"
+      "last_checked": "2026-12-23T22:44:25.803408Z"
     },
     {
       "duration": -1,
@@ -1959,7 +1959,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:11.390135Z"
+      "last_checked": "2026-12-23T22:43:50.533730Z"
     },
     {
       "duration": -1,
@@ -1970,7 +1970,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:48.748778Z"
+      "last_checked": "2026-12-23T22:44:27.325241Z"
     },
     {
       "duration": -1,
@@ -1981,7 +1981,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:48.231845Z"
+      "last_checked": "2026-12-23T22:44:26.819462Z"
     },
     {
       "duration": -1,
@@ -1992,7 +1992,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:11.899997Z"
+      "last_checked": "2026-12-23T22:43:51.042130Z"
     },
     {
       "duration": -1,
@@ -2003,7 +2003,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:49.778712Z"
+      "last_checked": "2026-12-23T22:44:28.337890Z"
     },
     {
       "duration": -1,
@@ -2014,7 +2014,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:49.265382Z"
+      "last_checked": "2026-12-23T22:44:27.831048Z"
     },
     {
       "duration": -1,
@@ -2025,7 +2025,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:12.431385Z"
+      "last_checked": "2026-12-23T22:43:51.549497Z"
     },
     {
       "duration": -1,
@@ -2036,7 +2036,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:50.814013Z"
+      "last_checked": "2026-12-23T22:44:29.351357Z"
     },
     {
       "duration": -1,
@@ -2047,7 +2047,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:50.301890Z"
+      "last_checked": "2026-12-23T22:44:28.845052Z"
     },
     {
       "duration": -1,
@@ -2058,7 +2058,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:12.946385Z"
+      "last_checked": "2026-12-23T22:43:52.056975Z"
     },
     {
       "duration": -1,
@@ -2069,7 +2069,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:51.850334Z"
+      "last_checked": "2026-12-23T22:44:30.363514Z"
     },
     {
       "duration": -1,
@@ -2080,7 +2080,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:51.327634Z"
+      "last_checked": "2026-12-23T22:44:29.856841Z"
     },
     {
       "duration": -1,
@@ -2091,7 +2091,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:13.453143Z"
+      "last_checked": "2026-12-23T22:43:52.564714Z"
     },
     {
       "duration": -1,
@@ -2102,7 +2102,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:52.882746Z"
+      "last_checked": "2026-12-23T22:44:31.379139Z"
     },
     {
       "duration": -1,
@@ -2113,7 +2113,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:52.371515Z"
+      "last_checked": "2026-12-23T22:44:30.871070Z"
     },
     {
       "duration": -1,
@@ -2124,7 +2124,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:13.969679Z"
+      "last_checked": "2026-12-23T22:43:53.073587Z"
     },
     {
       "duration": -1,
@@ -2135,7 +2135,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:53.916112Z"
+      "last_checked": "2026-12-23T22:44:32.394341Z"
     },
     {
       "duration": -1,
@@ -2146,7 +2146,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:53.397103Z"
+      "last_checked": "2026-12-23T22:44:31.888150Z"
     },
     {
       "duration": -1,
@@ -2157,7 +2157,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:14.490655Z"
+      "last_checked": "2026-12-23T22:43:53.581389Z"
     },
     {
       "duration": -1,
@@ -2168,7 +2168,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:54.964716Z"
+      "last_checked": "2026-12-23T22:44:33.411114Z"
     },
     {
       "duration": -1,
@@ -2179,7 +2179,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:54.450751Z"
+      "last_checked": "2026-12-23T22:44:32.902880Z"
     },
     {
       "duration": -1,
@@ -2190,7 +2190,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:15.002813Z"
+      "last_checked": "2026-12-23T22:43:54.088646Z"
     },
     {
       "duration": -1,
@@ -2201,7 +2201,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:55.994433Z"
+      "last_checked": "2026-12-23T22:44:34.433065Z"
     },
     {
       "duration": -1,
@@ -2212,7 +2212,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:55.479631Z"
+      "last_checked": "2026-12-23T22:44:33.925019Z"
     },
     {
       "duration": -1,
@@ -2223,7 +2223,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:15.542494Z"
+      "last_checked": "2026-12-23T22:43:54.595788Z"
     },
     {
       "duration": -1,
@@ -2234,7 +2234,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:57.039942Z"
+      "last_checked": "2026-12-23T22:44:35.446761Z"
     },
     {
       "duration": -1,
@@ -2245,7 +2245,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:56.509694Z"
+      "last_checked": "2026-12-23T22:44:34.940009Z"
     },
     {
       "duration": -1,
@@ -2256,7 +2256,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:17.080520Z"
+      "last_checked": "2026-12-23T22:43:56.252258Z"
     },
     {
       "duration": -1,
@@ -2267,7 +2267,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:00.165317Z"
+      "last_checked": "2026-12-23T22:44:38.496498Z"
     },
     {
       "duration": -1,
@@ -2278,7 +2278,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:59.638516Z"
+      "last_checked": "2026-12-23T22:44:37.989460Z"
     },
     {
       "duration": -1,
@@ -2289,7 +2289,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:17.607066Z"
+      "last_checked": "2026-12-23T22:43:56.762113Z"
     },
     {
       "duration": -1,
@@ -2300,7 +2300,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:01.223099Z"
+      "last_checked": "2026-12-23T22:44:39.513336Z"
     },
     {
       "duration": -1,
@@ -2311,7 +2311,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:00.694421Z"
+      "last_checked": "2026-12-23T22:44:39.004461Z"
     },
     {
       "duration": -1,
@@ -2322,7 +2322,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:18.137040Z"
+      "last_checked": "2026-12-23T22:43:57.270429Z"
     },
     {
       "duration": -1,
@@ -2333,7 +2333,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:02.260287Z"
+      "last_checked": "2026-12-23T22:44:40.526002Z"
     },
     {
       "duration": -1,
@@ -2344,7 +2344,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:01.738814Z"
+      "last_checked": "2026-12-23T22:44:40.020432Z"
     },
     {
       "duration": -1,
@@ -2355,7 +2355,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:18.654949Z"
+      "last_checked": "2026-12-23T22:43:57.865705Z"
     },
     {
       "duration": -1,
@@ -2366,7 +2366,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:03.291283Z"
+      "last_checked": "2026-12-23T22:44:41.538828Z"
     },
     {
       "duration": -1,
@@ -2377,7 +2377,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:02.774217Z"
+      "last_checked": "2026-12-23T22:44:41.032583Z"
     },
     {
       "duration": -1,
@@ -2388,7 +2388,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:19.174014Z"
+      "last_checked": "2026-12-23T22:43:58.372968Z"
     },
     {
       "duration": -1,
@@ -2399,7 +2399,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:04.328338Z"
+      "last_checked": "2026-12-23T22:44:42.556624Z"
     },
     {
       "duration": -1,
@@ -2410,7 +2410,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:03.807457Z"
+      "last_checked": "2026-12-23T22:44:42.046051Z"
     },
     {
       "duration": -1,
@@ -2421,7 +2421,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:22.268237Z"
+      "last_checked": "2026-12-23T22:44:01.423806Z"
     },
     {
       "duration": -1,
@@ -2432,7 +2432,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:10.582002Z"
+      "last_checked": "2026-12-23T22:44:48.648046Z"
     },
     {
       "duration": -1,
@@ -2443,7 +2443,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:10.051598Z"
+      "last_checked": "2026-12-23T22:44:48.139779Z"
     },
     {
       "duration": -1,
@@ -2454,7 +2454,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:22.785130Z"
+      "last_checked": "2026-12-23T22:44:01.931301Z"
     },
     {
       "duration": -1,
@@ -2465,7 +2465,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:11.644996Z"
+      "last_checked": "2026-12-23T22:44:49.661189Z"
     },
     {
       "duration": -1,
@@ -2476,7 +2476,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:11.116381Z"
+      "last_checked": "2026-12-23T22:44:49.155345Z"
     },
     {
       "duration": -1,
@@ -2487,7 +2487,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:25.419397Z"
+      "last_checked": "2026-12-23T22:44:04.464580Z"
     },
     {
       "duration": -1,
@@ -2498,7 +2498,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:16.793910Z"
+      "last_checked": "2026-12-23T22:44:54.735884Z"
     },
     {
       "duration": -1,
@@ -2509,7 +2509,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:16.284605Z"
+      "last_checked": "2026-12-23T22:44:54.228008Z"
     },
     {
       "duration": -1,
@@ -2520,7 +2520,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:25.937899Z"
+      "last_checked": "2026-12-23T22:44:04.971543Z"
     },
     {
       "duration": -1,
@@ -2531,7 +2531,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:17.841670Z"
+      "last_checked": "2026-12-23T22:44:55.750653Z"
     },
     {
       "duration": -1,
@@ -2542,7 +2542,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:17.307972Z"
+      "last_checked": "2026-12-23T22:44:55.243085Z"
     },
     {
       "duration": -1,
@@ -2553,7 +2553,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:24.904410Z"
+      "last_checked": "2026-12-23T22:44:03.957548Z"
     },
     {
       "duration": -1,
@@ -2564,7 +2564,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:15.769668Z"
+      "last_checked": "2026-12-23T22:44:53.719447Z"
     },
     {
       "duration": -1,
@@ -2575,7 +2575,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:15.246720Z"
+      "last_checked": "2026-12-23T22:44:53.214015Z"
     },
     {
       "duration": -1,
@@ -2586,7 +2586,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:26.461643Z"
+      "last_checked": "2026-12-23T22:44:05.478250Z"
     },
     {
       "duration": -1,
@@ -2597,7 +2597,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:18.887661Z"
+      "last_checked": "2026-12-23T22:44:56.765236Z"
     },
     {
       "duration": -1,
@@ -2608,7 +2608,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:18.355211Z"
+      "last_checked": "2026-12-23T22:44:56.259129Z"
     },
     {
       "duration": -1,
@@ -2619,7 +2619,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:26.971774Z"
+      "last_checked": "2026-12-23T22:44:05.985485Z"
     },
     {
       "duration": -1,
@@ -2630,7 +2630,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:19.934739Z"
+      "last_checked": "2026-12-23T22:44:57.776382Z"
     },
     {
       "duration": -1,
@@ -2641,7 +2641,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:19.408664Z"
+      "last_checked": "2026-12-23T22:44:57.270939Z"
     },
     {
       "duration": -1,
@@ -2652,7 +2652,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:27.490361Z"
+      "last_checked": "2026-12-23T22:44:06.492437Z"
     },
     {
       "duration": -1,
@@ -2663,7 +2663,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:20.968017Z"
+      "last_checked": "2026-12-23T22:44:58.788453Z"
     },
     {
       "duration": -1,
@@ -2674,7 +2674,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:20.444477Z"
+      "last_checked": "2026-12-23T22:44:58.282196Z"
     },
     {
       "duration": -1,
@@ -2685,7 +2685,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:28.003079Z"
+      "last_checked": "2026-12-23T22:44:06.998323Z"
     },
     {
       "duration": -1,
@@ -2696,7 +2696,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:22.011706Z"
+      "last_checked": "2026-12-23T22:44:59.811153Z"
     },
     {
       "duration": -1,
@@ -2707,7 +2707,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:21.492228Z"
+      "last_checked": "2026-12-23T22:44:59.302551Z"
     },
     {
       "duration": -1,
@@ -2718,7 +2718,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:29.045809Z"
+      "last_checked": "2026-12-23T22:44:08.012402Z"
     },
     {
       "duration": -1,
@@ -2729,7 +2729,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:24.082509Z"
+      "last_checked": "2026-12-23T22:45:01.841846Z"
     },
     {
       "duration": -1,
@@ -2740,7 +2740,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:23.567682Z"
+      "last_checked": "2026-12-23T22:45:01.334495Z"
     },
     {
       "duration": -1,
@@ -2751,7 +2751,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:23.315650Z"
+      "last_checked": "2026-12-23T22:44:02.438906Z"
     },
     {
       "duration": -1,
@@ -2762,7 +2762,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:12.666373Z"
+      "last_checked": "2026-12-23T22:44:50.677081Z"
     },
     {
       "duration": -1,
@@ -2773,7 +2773,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:12.156202Z"
+      "last_checked": "2026-12-23T22:44:50.170268Z"
     },
     {
       "duration": -1,
@@ -2784,7 +2784,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:23.863039Z"
+      "last_checked": "2026-12-23T22:44:02.944175Z"
     },
     {
       "duration": -1,
@@ -2795,7 +2795,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:13.708925Z"
+      "last_checked": "2026-12-23T22:44:51.690658Z"
     },
     {
       "duration": -1,
@@ -2806,7 +2806,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:13.187034Z"
+      "last_checked": "2026-12-23T22:44:51.183630Z"
     },
     {
       "duration": -1,
@@ -2817,7 +2817,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:24.382429Z"
+      "last_checked": "2026-12-23T22:44:03.451971Z"
     },
     {
       "duration": -1,
@@ -2828,7 +2828,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:14.732709Z"
+      "last_checked": "2026-12-23T22:44:52.705595Z"
     },
     {
       "duration": -1,
@@ -2839,7 +2839,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:14.221102Z"
+      "last_checked": "2026-12-23T22:44:52.199186Z"
     },
     {
       "duration": -1,
@@ -2850,7 +2850,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:28.527864Z"
+      "last_checked": "2026-12-23T22:44:07.504471Z"
     },
     {
       "duration": -1,
@@ -2861,7 +2861,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:23.050080Z"
+      "last_checked": "2026-12-23T22:45:00.824045Z"
     },
     {
       "duration": -1,
@@ -2872,7 +2872,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:22.526437Z"
+      "last_checked": "2026-12-23T22:45:00.318239Z"
     },
     {
       "duration": -1,
@@ -2883,7 +2883,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:30.599157Z"
+      "last_checked": "2026-12-23T22:44:09.530674Z"
     },
     {
       "duration": -1,
@@ -2894,7 +2894,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:50.972456Z"
+      "last_checked": "2026-12-23T22:43:30.146908Z"
     },
     {
       "duration": -1,
@@ -2905,7 +2905,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:26.674821Z"
+      "last_checked": "2026-12-23T22:45:04.377050Z"
     },
     {
       "duration": -1,
@@ -2916,7 +2916,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:29.566472Z"
+      "last_checked": "2026-12-23T22:44:08.518003Z"
     },
     {
       "duration": -1,
@@ -2927,7 +2927,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:25.119850Z"
+      "last_checked": "2026-12-23T22:45:02.855552Z"
     },
     {
       "duration": -1,
@@ -2938,7 +2938,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:24.592928Z"
+      "last_checked": "2026-12-23T22:45:02.348478Z"
     },
     {
       "duration": -1,
@@ -2949,7 +2949,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:30.083812Z"
+      "last_checked": "2026-12-23T22:44:09.023510Z"
     },
     {
       "duration": -1,
@@ -2960,7 +2960,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:26.157728Z"
+      "last_checked": "2026-12-23T22:45:03.869173Z"
     },
     {
       "duration": -1,
@@ -2971,7 +2971,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:25.641155Z"
+      "last_checked": "2026-12-23T22:45:03.362531Z"
     },
     {
       "duration": -1,
@@ -2982,7 +2982,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:32.141717Z"
+      "last_checked": "2026-12-23T22:44:11.059982Z"
     },
     {
       "duration": -1,
@@ -2993,7 +2993,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:54.194829Z"
+      "last_checked": "2026-12-23T22:43:33.336698Z"
     },
     {
       "duration": -1,
@@ -3004,7 +3004,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:53.644001Z"
+      "last_checked": "2026-12-23T22:43:32.827892Z"
     },
     {
       "duration": -1,
@@ -3015,7 +3015,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:31.115805Z"
+      "last_checked": "2026-12-23T22:44:10.046196Z"
     },
     {
       "duration": -1,
@@ -3026,7 +3026,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:52.071861Z"
+      "last_checked": "2026-12-23T22:43:31.240038Z"
     },
     {
       "duration": -1,
@@ -3037,7 +3037,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:51.513812Z"
+      "last_checked": "2026-12-23T22:43:30.658198Z"
     },
     {
       "duration": -1,
@@ -3048,7 +3048,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:31.629717Z"
+      "last_checked": "2026-12-23T22:44:10.553246Z"
     },
     {
       "duration": -1,
@@ -3059,7 +3059,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:53.104847Z"
+      "last_checked": "2026-12-23T22:43:32.320865Z"
     },
     {
       "duration": -1,
@@ -3070,7 +3070,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:52.587791Z"
+      "last_checked": "2026-12-23T22:43:31.782099Z"
     },
     {
       "duration": -1,
@@ -3081,7 +3081,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:34.728951Z"
+      "last_checked": "2026-12-23T22:44:13.600406Z"
     },
     {
       "duration": -1,
@@ -3092,7 +3092,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:59.468008Z"
+      "last_checked": "2026-12-23T22:43:38.671829Z"
     },
     {
       "duration": -1,
@@ -3103,7 +3103,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:58.958356Z"
+      "last_checked": "2026-12-23T22:43:38.100170Z"
     },
     {
       "duration": -1,
@@ -3114,7 +3114,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:37.329861Z"
+      "last_checked": "2026-12-23T22:44:16.132158Z"
     },
     {
       "duration": -1,
@@ -3125,7 +3125,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:04.672029Z"
+      "last_checked": "2026-12-23T22:43:43.920780Z"
     },
     {
       "duration": -1,
@@ -3136,7 +3136,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:04.162474Z"
+      "last_checked": "2026-12-23T22:43:43.412211Z"
     },
     {
       "duration": -1,
@@ -3147,7 +3147,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:37.848423Z"
+      "last_checked": "2026-12-23T22:44:16.645515Z"
     },
     {
       "duration": -1,
@@ -3158,7 +3158,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:05.726036Z"
+      "last_checked": "2026-12-23T22:43:44.936040Z"
     },
     {
       "duration": -1,
@@ -3169,7 +3169,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:05.193443Z"
+      "last_checked": "2026-12-23T22:43:44.427952Z"
     },
     {
       "duration": -1,
@@ -3180,7 +3180,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:38.369363Z"
+      "last_checked": "2026-12-23T22:44:17.152858Z"
     },
     {
       "duration": -1,
@@ -3191,7 +3191,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:06.752643Z"
+      "last_checked": "2026-12-23T22:43:45.951527Z"
     },
     {
       "duration": -1,
@@ -3202,7 +3202,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:06.232911Z"
+      "last_checked": "2026-12-23T22:43:45.444520Z"
     },
     {
       "duration": -1,
@@ -3213,7 +3213,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:38.902178Z"
+      "last_checked": "2026-12-23T22:44:17.660849Z"
     },
     {
       "duration": -1,
@@ -3224,7 +3224,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:07.783860Z"
+      "last_checked": "2026-12-23T22:43:46.966470Z"
     },
     {
       "duration": -1,
@@ -3235,7 +3235,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:07.273497Z"
+      "last_checked": "2026-12-23T22:43:46.457574Z"
     },
     {
       "duration": -1,
@@ -3246,7 +3246,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:39.420144Z"
+      "last_checked": "2026-12-23T22:44:18.169288Z"
     },
     {
       "duration": -1,
@@ -3257,7 +3257,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:08.821023Z"
+      "last_checked": "2026-12-23T22:43:47.985189Z"
     },
     {
       "duration": -1,
@@ -3268,7 +3268,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:08.296933Z"
+      "last_checked": "2026-12-23T22:43:47.474521Z"
     },
     {
       "duration": -1,
@@ -3279,7 +3279,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:32.651898Z"
+      "last_checked": "2026-12-23T22:44:11.565481Z"
     },
     {
       "duration": -1,
@@ -3290,7 +3290,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:55.234674Z"
+      "last_checked": "2026-12-23T22:43:34.418565Z"
     },
     {
       "duration": -1,
@@ -3301,7 +3301,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:54.722922Z"
+      "last_checked": "2026-12-23T22:43:33.907780Z"
     },
     {
       "duration": -1,
@@ -3312,7 +3312,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:33.168515Z"
+      "last_checked": "2026-12-23T22:44:12.073080Z"
     },
     {
       "duration": -1,
@@ -3323,7 +3323,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:56.351808Z"
+      "last_checked": "2026-12-23T22:43:35.436659Z"
     },
     {
       "duration": -1,
@@ -3334,7 +3334,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:55.751718Z"
+      "last_checked": "2026-12-23T22:43:34.927151Z"
     },
     {
       "duration": -1,
@@ -3345,7 +3345,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:33.694265Z"
+      "last_checked": "2026-12-23T22:44:12.585437Z"
     },
     {
       "duration": -1,
@@ -3356,7 +3356,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:57.431038Z"
+      "last_checked": "2026-12-23T22:43:36.451889Z"
     },
     {
       "duration": -1,
@@ -3367,7 +3367,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:56.877601Z"
+      "last_checked": "2026-12-23T22:43:35.943989Z"
     },
     {
       "duration": -1,
@@ -3378,7 +3378,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:34.210606Z"
+      "last_checked": "2026-12-23T22:44:13.092614Z"
     },
     {
       "duration": -1,
@@ -3389,7 +3389,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:58.448870Z"
+      "last_checked": "2026-12-23T22:43:37.526163Z"
     },
     {
       "duration": -1,
@@ -3400,7 +3400,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:57.938903Z"
+      "last_checked": "2026-12-23T22:43:37.017945Z"
     },
     {
       "duration": -1,
@@ -3411,7 +3411,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:35.238802Z"
+      "last_checked": "2026-12-23T22:44:14.106398Z"
     },
     {
       "duration": -1,
@@ -3422,7 +3422,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:00.510667Z"
+      "last_checked": "2026-12-23T22:43:39.765336Z"
     },
     {
       "duration": -1,
@@ -3433,7 +3433,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:59.999977Z"
+      "last_checked": "2026-12-23T22:43:39.258690Z"
     },
     {
       "duration": -1,
@@ -3444,7 +3444,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:35.769702Z"
+      "last_checked": "2026-12-23T22:44:14.612343Z"
     },
     {
       "duration": -1,
@@ -3455,7 +3455,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:01.566125Z"
+      "last_checked": "2026-12-23T22:43:40.873977Z"
     },
     {
       "duration": -1,
@@ -3466,7 +3466,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:01.029759Z"
+      "last_checked": "2026-12-23T22:43:40.301500Z"
     },
     {
       "duration": -1,
@@ -3477,7 +3477,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:36.291856Z"
+      "last_checked": "2026-12-23T22:44:15.119141Z"
     },
     {
       "duration": -1,
@@ -3488,7 +3488,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:02.601084Z"
+      "last_checked": "2026-12-23T22:43:41.889486Z"
     },
     {
       "duration": -1,
@@ -3499,7 +3499,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:02.081038Z"
+      "last_checked": "2026-12-23T22:43:41.381587Z"
     },
     {
       "duration": -1,
@@ -3510,7 +3510,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:36.814716Z"
+      "last_checked": "2026-12-23T22:44:15.626228Z"
     },
     {
       "duration": -1,
@@ -3521,7 +3521,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:03.645092Z"
+      "last_checked": "2026-12-23T22:43:42.904075Z"
     },
     {
       "duration": -1,
@@ -3532,7 +3532,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:03.122502Z"
+      "last_checked": "2026-12-23T22:43:42.396199Z"
     },
     {
       "duration": -1,
@@ -3543,7 +3543,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:40.973411Z"
+      "last_checked": "2026-12-23T22:44:19.689820Z"
     },
     {
       "duration": -1,
@@ -3554,7 +3554,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:11.900125Z"
+      "last_checked": "2026-12-23T22:43:51.042342Z"
     },
     {
       "duration": -1,
@@ -3565,7 +3565,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:11.390251Z"
+      "last_checked": "2026-12-23T22:43:50.533670Z"
     },
     {
       "duration": -1,
@@ -3576,7 +3576,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:41.493949Z"
+      "last_checked": "2026-12-23T22:44:20.197151Z"
     },
     {
       "duration": -1,
@@ -3587,7 +3587,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:12.946291Z"
+      "last_checked": "2026-12-23T22:43:52.057070Z"
     },
     {
       "duration": -1,
@@ -3598,7 +3598,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:12.431614Z"
+      "last_checked": "2026-12-23T22:43:51.549584Z"
     },
     {
       "duration": -1,
@@ -3609,7 +3609,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:42.534672Z"
+      "last_checked": "2026-12-23T22:44:21.225623Z"
     },
     {
       "duration": -1,
@@ -3620,7 +3620,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:15.003025Z"
+      "last_checked": "2026-12-23T22:43:54.088737Z"
     },
     {
       "duration": -1,
@@ -3631,7 +3631,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:14.490390Z"
+      "last_checked": "2026-12-23T22:43:53.581483Z"
     },
     {
       "duration": -1,
@@ -3642,7 +3642,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:43.056780Z"
+      "last_checked": "2026-12-23T22:44:21.733436Z"
     },
     {
       "duration": -1,
@@ -3653,7 +3653,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:16.052514Z"
+      "last_checked": "2026-12-23T22:43:55.102351Z"
     },
     {
       "duration": -1,
@@ -3664,7 +3664,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:15.542364Z"
+      "last_checked": "2026-12-23T22:43:54.595696Z"
     },
     {
       "duration": -1,
@@ -3675,7 +3675,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:43.566108Z"
+      "last_checked": "2026-12-23T22:44:22.241074Z"
     },
     {
       "duration": -1,
@@ -3686,7 +3686,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:17.080771Z"
+      "last_checked": "2026-12-23T22:43:56.252062Z"
     },
     {
       "duration": -1,
@@ -3697,7 +3697,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:16.572114Z"
+      "last_checked": "2026-12-23T22:43:55.682445Z"
     },
     {
       "duration": -1,
@@ -3708,7 +3708,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:44.078627Z"
+      "last_checked": "2026-12-23T22:44:22.748153Z"
     },
     {
       "duration": -1,
@@ -3719,7 +3719,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:18.137147Z"
+      "last_checked": "2026-12-23T22:43:57.270539Z"
     },
     {
       "duration": -1,
@@ -3730,7 +3730,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:17.606832Z"
+      "last_checked": "2026-12-23T22:43:56.762032Z"
     },
     {
       "duration": -1,
@@ -3741,7 +3741,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:45.647542Z"
+      "last_checked": "2026-12-23T22:44:24.272907Z"
     },
     {
       "duration": -1,
@@ -3752,7 +3752,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:21.233984Z"
+      "last_checked": "2026-12-23T22:44:00.409600Z"
     },
     {
       "duration": -1,
@@ -3763,7 +3763,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:20.724798Z"
+      "last_checked": "2026-12-23T22:43:59.901156Z"
     },
     {
       "duration": -1,
@@ -3774,7 +3774,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:46.158268Z"
+      "last_checked": "2026-12-23T22:44:24.789589Z"
     },
     {
       "duration": -1,
@@ -3785,7 +3785,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:22.268378Z"
+      "last_checked": "2026-12-23T22:44:01.423901Z"
     },
     {
       "duration": -1,
@@ -3796,7 +3796,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:21.747136Z"
+      "last_checked": "2026-12-23T22:44:00.917073Z"
     },
     {
       "duration": -1,
@@ -3807,7 +3807,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:46.676882Z"
+      "last_checked": "2026-12-23T22:44:25.295468Z"
     },
     {
       "duration": -1,
@@ -3818,7 +3818,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:23.315565Z"
+      "last_checked": "2026-12-23T22:44:02.438814Z"
     },
     {
       "duration": -1,
@@ -3829,18 +3829,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:22.785221Z"
-    },
-    {
-      "duration": -1,
-      "attributes": "tvg-id=\"abc-wabc-new-york-ny\" tvg-name=\"ABC (WABC) New York, NY\" group-title=\"Live\",ABC (WABC) New York",
-      "name": "NY",
-      "original_url": "https://tvpass.org/live/WNET/sd",
-      "stream_url": "https://tvpass.org/live/WNET/sd",
-      "logo": "",
-      "group": "Live",
-      "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:19.934613Z"
+      "last_checked": "2026-12-23T22:44:01.931096Z"
     },
     {
       "duration": -1,
@@ -3851,7 +3840,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:53.104755Z"
+      "last_checked": "2026-12-23T22:43:32.320953Z"
     },
     {
       "duration": -1,
@@ -3862,7 +3851,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:16.571809Z"
+      "last_checked": "2026-12-23T22:43:55.682525Z"
     },
     {
       "duration": -1,
@@ -3873,7 +3862,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:42.017199Z"
+      "last_checked": "2026-12-23T22:44:20.705924Z"
     },
     {
       "duration": -1,
@@ -3884,29 +3873,18 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:50.301982Z"
+      "last_checked": "2026-12-23T22:44:28.844979Z"
     },
     {
       "duration": -1,
-      "attributes": "tvg-id=\"nbc-wnbc-new-york-ny\" tvg-name=\"NBC (WNBC) New York, NY HD\" group-title=\"Live\",NBC (WNBC) New York",
-      "name": "NY HD",
-      "original_url": "https://tvpass.org/live/WNET/hd",
-      "stream_url": "https://tvpass.org/live/WNET/hd",
+      "attributes": "tvg-id=\"abc-wabc-new-york-ny\" tvg-name=\"ABC (WABC) New York, NY\" group-title=\"Live\",ABC (WABC) New York",
+      "name": "NY",
+      "original_url": "https://tvpass.org/live/WNET/sd",
+      "stream_url": "https://tvpass.org/live/WNET/sd",
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:13.969766Z"
-    },
-    {
-      "duration": -1,
-      "attributes": "tvg-id=\"pbs-wnet-new-york-ny\" tvg-name=\"PBS (WNET) New York, NY HD\" group-title=\"Live\",PBS (WNET) New York",
-      "name": "NY HD",
-      "original_url": "https://tvpass.org/live/WNET/hd",
-      "stream_url": "https://tvpass.org/live/WNET/hd",
-      "logo": "",
-      "group": "Live",
-      "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:30.599257Z"
+      "last_checked": "2026-12-23T22:44:57.776271Z"
     },
     {
       "duration": -1,
@@ -3917,7 +3895,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:53.644156Z"
+      "last_checked": "2026-12-23T22:43:32.828055Z"
     },
     {
       "duration": -1,
@@ -3928,7 +3906,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:12.431518Z"
+      "last_checked": "2026-12-23T22:43:51.549395Z"
     },
     {
       "duration": -1,
@@ -3939,29 +3917,29 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:59.121470Z"
+      "last_checked": "2026-12-23T22:44:37.482236Z"
     },
     {
       "duration": -1,
-      "attributes": "tvg-id=\"nbc-wnbc-new-york-ny\" tvg-name=\"NBC (WNBC) New York, NY SD\" group-title=\"Live\",NBC (WNBC) New York",
-      "name": "NY SD",
-      "original_url": "https://tvpass.org/live/WNET/sd",
-      "stream_url": "https://tvpass.org/live/WNET/sd",
+      "attributes": "tvg-id=\"nbc-wnbc-new-york-ny\" tvg-name=\"NBC (WNBC) New York, NY HD\" group-title=\"Live\",NBC (WNBC) New York",
+      "name": "NY HD",
+      "original_url": "https://tvpass.org/live/WNET/hd",
+      "stream_url": "https://tvpass.org/live/WNET/hd",
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:13.453224Z"
+      "last_checked": "2026-12-23T22:43:53.073504Z"
     },
     {
       "duration": -1,
-      "attributes": "tvg-id=\"pbs-wnet-new-york-ny\" tvg-name=\"PBS (WNET) New York, NY SD\" group-title=\"Live\",PBS (WNET) New York",
-      "name": "NY SD",
-      "original_url": "https://tvpass.org/live/WNET/sd",
-      "stream_url": "https://tvpass.org/live/WNET/sd",
+      "attributes": "tvg-id=\"pbs-wnet-new-york-ny\" tvg-name=\"PBS (WNET) New York, NY HD\" group-title=\"Live\",PBS (WNET) New York",
+      "name": "NY HD",
+      "original_url": "https://tvpass.org/live/WNET/hd",
+      "stream_url": "https://tvpass.org/live/WNET/hd",
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:30.083745Z"
+      "last_checked": "2026-12-23T22:44:09.530866Z"
     },
     {
       "duration": -1,
@@ -3972,7 +3950,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:31:53.104327Z"
+      "last_checked": "2026-12-23T22:43:32.320572Z"
     },
     {
       "duration": -1,
@@ -3983,7 +3961,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:11.900213Z"
+      "last_checked": "2026-12-23T22:43:51.042234Z"
     },
     {
       "duration": -1,
@@ -3994,7 +3972,29 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:58.601996Z"
+      "last_checked": "2026-12-23T22:44:36.974616Z"
+    },
+    {
+      "duration": -1,
+      "attributes": "tvg-id=\"nbc-wnbc-new-york-ny\" tvg-name=\"NBC (WNBC) New York, NY SD\" group-title=\"Live\",NBC (WNBC) New York",
+      "name": "NY SD",
+      "original_url": "https://tvpass.org/live/WNET/sd",
+      "stream_url": "https://tvpass.org/live/WNET/sd",
+      "logo": "",
+      "group": "Live",
+      "status": "connection_error",
+      "last_checked": "2026-12-23T22:43:52.564828Z"
+    },
+    {
+      "duration": -1,
+      "attributes": "tvg-id=\"pbs-wnet-new-york-ny\" tvg-name=\"PBS (WNET) New York, NY SD\" group-title=\"Live\",PBS (WNET) New York",
+      "name": "NY SD",
+      "original_url": "https://tvpass.org/live/WNET/sd",
+      "stream_url": "https://tvpass.org/live/WNET/sd",
+      "logo": "",
+      "group": "Live",
+      "status": "connection_error",
+      "last_checked": "2026-12-23T22:44:09.023386Z"
     },
     {
       "duration": -1,
@@ -4005,7 +4005,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:39.939177Z"
+      "last_checked": "2026-12-23T22:44:18.675476Z"
     },
     {
       "duration": -1,
@@ -4016,7 +4016,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:09.842809Z"
+      "last_checked": "2026-12-23T22:43:49.001754Z"
     },
     {
       "duration": -1,
@@ -4027,7 +4027,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:09.331720Z"
+      "last_checked": "2026-12-23T22:43:48.494134Z"
     },
     {
       "duration": -1,
@@ -4038,7 +4038,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:40.451794Z"
+      "last_checked": "2026-12-23T22:44:19.182717Z"
     },
     {
       "duration": -1,
@@ -4049,7 +4049,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:10.870777Z"
+      "last_checked": "2026-12-23T22:43:50.026240Z"
     },
     {
       "duration": -1,
@@ -4060,7 +4060,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:10.358293Z"
+      "last_checked": "2026-12-23T22:43:49.509395Z"
     },
     {
       "duration": -1,
@@ -4071,7 +4071,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:44.601728Z"
+      "last_checked": "2026-12-23T22:44:23.256636Z"
     },
     {
       "duration": -1,
@@ -4082,7 +4082,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:19.173859Z"
+      "last_checked": "2026-12-23T22:43:58.372791Z"
     },
     {
       "duration": -1,
@@ -4093,7 +4093,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:18.654814Z"
+      "last_checked": "2026-12-23T22:43:57.865597Z"
     },
     {
       "duration": -1,
@@ -4104,7 +4104,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:45.126370Z"
+      "last_checked": "2026-12-23T22:44:23.764515Z"
     },
     {
       "duration": -1,
@@ -4115,7 +4115,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:20.200477Z"
+      "last_checked": "2026-12-23T22:43:59.392870Z"
     },
     {
       "duration": -1,
@@ -4126,7 +4126,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:19.685693Z"
+      "last_checked": "2026-12-23T22:43:58.884071Z"
     },
     {
       "duration": -1,
@@ -4137,7 +4137,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:47.197055Z"
+      "last_checked": "2026-12-23T22:44:25.803576Z"
     },
     {
       "duration": -1,
@@ -4148,7 +4148,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:24.382605Z"
+      "last_checked": "2026-12-23T22:44:03.451888Z"
     },
     {
       "duration": -1,
@@ -4159,7 +4159,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:23.862795Z"
+      "last_checked": "2026-12-23T22:44:02.944384Z"
     },
     {
       "duration": -1,
@@ -4170,7 +4170,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:47.715825Z"
+      "last_checked": "2026-12-23T22:44:26.312427Z"
     },
     {
       "duration": -1,
@@ -4181,7 +4181,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:25.419172Z"
+      "last_checked": "2026-12-23T22:44:04.464389Z"
     },
     {
       "duration": -1,
@@ -4192,7 +4192,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:24.904324Z"
+      "last_checked": "2026-12-23T22:44:03.957450Z"
     },
     {
       "duration": -1,
@@ -4203,7 +4203,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:48.232107Z"
+      "last_checked": "2026-12-23T22:44:26.819654Z"
     },
     {
       "duration": -1,
@@ -4214,7 +4214,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:26.461799Z"
+      "last_checked": "2026-12-23T22:44:05.478169Z"
     },
     {
       "duration": -1,
@@ -4225,7 +4225,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:25.938003Z"
+      "last_checked": "2026-12-23T22:44:04.971729Z"
     },
     {
       "duration": -1,
@@ -4236,7 +4236,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:48.749002Z"
+      "last_checked": "2026-12-23T22:44:27.325453Z"
     },
     {
       "duration": -1,
@@ -4247,7 +4247,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:27.490160Z"
+      "last_checked": "2026-12-23T22:44:06.492626Z"
     },
     {
       "duration": -1,
@@ -4258,7 +4258,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:26.971852Z"
+      "last_checked": "2026-12-23T22:44:05.985609Z"
     },
     {
       "duration": -1,
@@ -4269,7 +4269,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:49.265515Z"
+      "last_checked": "2026-12-23T22:44:27.830839Z"
     },
     {
       "duration": -1,
@@ -4280,7 +4280,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:28.527595Z"
+      "last_checked": "2026-12-23T22:44:07.504550Z"
     },
     {
       "duration": -1,
@@ -4291,7 +4291,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:28.002989Z"
+      "last_checked": "2026-12-23T22:44:06.998216Z"
     },
     {
       "duration": -1,
@@ -4302,7 +4302,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:49.778468Z"
+      "last_checked": "2026-12-23T22:44:28.337808Z"
     },
     {
       "duration": -1,
@@ -4313,7 +4313,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:29.566624Z"
+      "last_checked": "2026-12-23T22:44:08.517931Z"
     },
     {
       "duration": -1,
@@ -4324,7 +4324,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:29.045666Z"
+      "last_checked": "2026-12-23T22:44:08.012298Z"
     },
     {
       "duration": -1,
@@ -4335,7 +4335,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:50.814220Z"
+      "last_checked": "2026-12-23T22:44:29.351436Z"
     },
     {
       "duration": -1,
@@ -4346,7 +4346,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:31.629475Z"
+      "last_checked": "2026-12-23T22:44:10.553149Z"
     },
     {
       "duration": -1,
@@ -4357,7 +4357,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:31.115684Z"
+      "last_checked": "2026-12-23T22:44:10.046278Z"
     },
     {
       "duration": -1,
@@ -4368,7 +4368,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:51.850235Z"
+      "last_checked": "2026-12-23T22:44:30.363628Z"
     },
     {
       "duration": -1,
@@ -4379,7 +4379,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:33.694108Z"
+      "last_checked": "2026-12-23T22:44:12.585223Z"
     },
     {
       "duration": -1,
@@ -4390,7 +4390,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:33.168392Z"
+      "last_checked": "2026-12-23T22:44:12.072986Z"
     },
     {
       "duration": -1,
@@ -4401,7 +4401,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:53.397254Z"
+      "last_checked": "2026-12-23T22:44:31.888055Z"
     },
     {
       "duration": -1,
@@ -4412,7 +4412,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:36.814486Z"
+      "last_checked": "2026-12-23T22:44:15.626035Z"
     },
     {
       "duration": -1,
@@ -4423,7 +4423,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:36.292080Z"
+      "last_checked": "2026-12-23T22:44:15.119199Z"
     },
     {
       "duration": -1,
@@ -4434,7 +4434,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:51.327765Z"
+      "last_checked": "2026-12-23T22:44:29.857021Z"
     },
     {
       "duration": -1,
@@ -4445,7 +4445,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:32.651683Z"
+      "last_checked": "2026-12-23T22:44:11.565573Z"
     },
     {
       "duration": -1,
@@ -4456,7 +4456,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:32.141631Z"
+      "last_checked": "2026-12-23T22:44:11.059800Z"
     },
     {
       "duration": -1,
@@ -4467,7 +4467,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:52.882517Z"
+      "last_checked": "2026-12-23T22:44:31.379032Z"
     },
     {
       "duration": -1,
@@ -4478,7 +4478,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:35.769609Z"
+      "last_checked": "2026-12-23T22:44:14.612231Z"
     },
     {
       "duration": -1,
@@ -4489,7 +4489,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:35.238708Z"
+      "last_checked": "2026-12-23T22:44:14.106210Z"
     },
     {
       "duration": -1,
@@ -4500,7 +4500,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:52.371433Z"
+      "last_checked": "2026-12-23T22:44:30.870979Z"
     },
     {
       "duration": -1,
@@ -4511,7 +4511,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:34.728708Z"
+      "last_checked": "2026-12-23T22:44:13.600597Z"
     },
     {
       "duration": -1,
@@ -4522,7 +4522,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:34.210381Z"
+      "last_checked": "2026-12-23T22:44:13.092446Z"
     },
     {
       "duration": -1,
@@ -4533,7 +4533,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:53.916203Z"
+      "last_checked": "2026-12-23T22:44:32.394433Z"
     },
     {
       "duration": -1,
@@ -4544,7 +4544,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:37.848596Z"
+      "last_checked": "2026-12-23T22:44:16.645061Z"
     },
     {
       "duration": -1,
@@ -4555,7 +4555,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:37.329804Z"
+      "last_checked": "2026-12-23T22:44:16.132352Z"
     },
     {
       "duration": -1,
@@ -4566,7 +4566,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:54.450515Z"
+      "last_checked": "2026-12-23T22:44:32.902701Z"
     },
     {
       "duration": -1,
@@ -4577,7 +4577,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:38.902327Z"
+      "last_checked": "2026-12-23T22:44:17.661019Z"
     },
     {
       "duration": -1,
@@ -4588,7 +4588,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:38.369610Z"
+      "last_checked": "2026-12-23T22:44:17.153011Z"
     },
     {
       "duration": -1,
@@ -4599,7 +4599,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:54.964632Z"
+      "last_checked": "2026-12-23T22:44:33.411215Z"
     },
     {
       "duration": -1,
@@ -4610,7 +4610,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:39.939275Z"
+      "last_checked": "2026-12-23T22:44:18.675655Z"
     },
     {
       "duration": -1,
@@ -4621,7 +4621,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:39.419900Z"
+      "last_checked": "2026-12-23T22:44:18.169214Z"
     },
     {
       "duration": -1,
@@ -4632,7 +4632,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:55.479403Z"
+      "last_checked": "2026-12-23T22:44:33.925108Z"
     },
     {
       "duration": -1,
@@ -4643,7 +4643,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:40.973653Z"
+      "last_checked": "2026-12-23T22:44:19.689991Z"
     },
     {
       "duration": -1,
@@ -4654,7 +4654,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:40.452011Z"
+      "last_checked": "2026-12-23T22:44:19.183151Z"
     },
     {
       "duration": -1,
@@ -4665,7 +4665,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:55.994293Z"
+      "last_checked": "2026-12-23T22:44:34.433172Z"
     },
     {
       "duration": -1,
@@ -4676,7 +4676,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:42.017289Z"
+      "last_checked": "2026-12-23T22:44:20.705823Z"
     },
     {
       "duration": -1,
@@ -4687,7 +4687,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:41.493880Z"
+      "last_checked": "2026-12-23T22:44:20.197073Z"
     },
     {
       "duration": -1,
@@ -4698,7 +4698,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:56.509780Z"
+      "last_checked": "2026-12-23T22:44:34.940123Z"
     },
     {
       "duration": -1,
@@ -4709,7 +4709,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:43.056674Z"
+      "last_checked": "2026-12-23T22:44:21.733357Z"
     },
     {
       "duration": -1,
@@ -4720,7 +4720,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:42.535236Z"
+      "last_checked": "2026-12-23T22:44:21.225719Z"
     },
     {
       "duration": -1,
@@ -4731,7 +4731,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:57.040033Z"
+      "last_checked": "2026-12-23T22:44:35.446680Z"
     },
     {
       "duration": -1,
@@ -4742,7 +4742,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:44.078765Z"
+      "last_checked": "2026-12-23T22:44:22.748234Z"
     },
     {
       "duration": -1,
@@ -4753,7 +4753,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:43.566023Z"
+      "last_checked": "2026-12-23T22:44:22.241153Z"
     },
     {
       "duration": -1,
@@ -4764,7 +4764,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:57.554704Z"
+      "last_checked": "2026-12-23T22:44:35.953822Z"
     },
     {
       "duration": -1,
@@ -4775,7 +4775,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:45.126520Z"
+      "last_checked": "2026-12-23T22:44:23.764603Z"
     },
     {
       "duration": -1,
@@ -4786,7 +4786,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:44.601875Z"
+      "last_checked": "2026-12-23T22:44:23.256716Z"
     },
     {
       "duration": -1,
@@ -4797,7 +4797,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:58.076716Z"
+      "last_checked": "2026-12-23T22:44:36.461695Z"
     },
     {
       "duration": -1,
@@ -4808,7 +4808,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:46.158140Z"
+      "last_checked": "2026-12-23T22:44:24.789465Z"
     },
     {
       "duration": -1,
@@ -4819,7 +4819,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:45.647773Z"
+      "last_checked": "2026-12-23T22:44:24.272991Z"
     },
     {
       "duration": -1,
@@ -4830,7 +4830,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:58.601906Z"
+      "last_checked": "2026-12-23T22:44:36.974426Z"
     },
     {
       "duration": -1,
@@ -4841,7 +4841,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:47.196926Z"
+      "last_checked": "2026-12-23T22:44:25.803491Z"
     },
     {
       "duration": -1,
@@ -4852,7 +4852,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:46.676805Z"
+      "last_checked": "2026-12-23T22:44:25.295264Z"
     },
     {
       "duration": -1,
@@ -4863,7 +4863,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:59.121381Z"
+      "last_checked": "2026-12-23T22:44:37.482078Z"
     },
     {
       "duration": -1,
@@ -4874,7 +4874,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:48.232000Z"
+      "last_checked": "2026-12-23T22:44:26.819573Z"
     },
     {
       "duration": -1,
@@ -4885,7 +4885,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:47.715736Z"
+      "last_checked": "2026-12-23T22:44:26.312513Z"
     },
     {
       "duration": -1,
@@ -4896,7 +4896,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:59.638631Z"
+      "last_checked": "2026-12-23T22:44:37.989345Z"
     },
     {
       "duration": -1,
@@ -4907,7 +4907,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:49.265615Z"
+      "last_checked": "2026-12-23T22:44:27.830964Z"
     },
     {
       "duration": -1,
@@ -4918,7 +4918,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:48.748917Z"
+      "last_checked": "2026-12-23T22:44:27.325364Z"
     },
     {
       "duration": -1,
@@ -4929,7 +4929,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:00.165469Z"
+      "last_checked": "2026-12-23T22:44:38.496408Z"
     },
     {
       "duration": -1,
@@ -4940,7 +4940,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:50.302114Z"
+      "last_checked": "2026-12-23T22:44:28.844878Z"
     },
     {
       "duration": -1,
@@ -4951,7 +4951,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:49.778616Z"
+      "last_checked": "2026-12-23T22:44:28.337718Z"
     },
     {
       "duration": -1,
@@ -4962,7 +4962,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:00.694193Z"
+      "last_checked": "2026-12-23T22:44:39.004341Z"
     },
     {
       "duration": -1,
@@ -4973,7 +4973,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:51.327854Z"
+      "last_checked": "2026-12-23T22:44:29.856940Z"
     },
     {
       "duration": -1,
@@ -4984,7 +4984,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:50.814141Z"
+      "last_checked": "2026-12-23T22:44:29.351233Z"
     },
     {
       "duration": -1,
@@ -4995,7 +4995,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:03.807561Z"
+      "last_checked": "2026-12-23T22:44:42.045965Z"
     },
     {
       "duration": -1,
@@ -5006,7 +5006,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:57.554607Z"
+      "last_checked": "2026-12-23T22:44:35.953641Z"
     },
     {
       "duration": -1,
@@ -5017,7 +5017,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:57.039792Z"
+      "last_checked": "2026-12-23T22:44:35.446583Z"
     },
     {
       "duration": -1,
@@ -5028,7 +5028,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:04.328421Z"
+      "last_checked": "2026-12-23T22:44:42.556777Z"
     },
     {
       "duration": -1,
@@ -5039,7 +5039,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:58.602137Z"
+      "last_checked": "2026-12-23T22:44:36.974536Z"
     },
     {
       "duration": -1,
@@ -5050,7 +5050,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:58.076828Z"
+      "last_checked": "2026-12-23T22:44:36.461549Z"
     },
     {
       "duration": -1,
@@ -5061,7 +5061,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:04.850495Z"
+      "last_checked": "2026-12-23T22:44:43.064018Z"
     },
     {
       "duration": -1,
@@ -5072,7 +5072,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:59.638753Z"
+      "last_checked": "2026-12-23T22:44:37.989540Z"
     },
     {
       "duration": -1,
@@ -5083,7 +5083,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:59.121239Z"
+      "last_checked": "2026-12-23T22:44:37.482163Z"
     },
     {
       "duration": -1,
@@ -5094,7 +5094,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:06.397630Z"
+      "last_checked": "2026-12-23T22:44:44.586796Z"
     },
     {
       "duration": -1,
@@ -5105,7 +5105,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:02.774438Z"
+      "last_checked": "2026-12-23T22:44:41.032476Z"
     },
     {
       "duration": -1,
@@ -5116,7 +5116,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:02.260384Z"
+      "last_checked": "2026-12-23T22:44:40.526099Z"
     },
     {
       "duration": -1,
@@ -5127,7 +5127,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:06.907110Z"
+      "last_checked": "2026-12-23T22:44:45.094238Z"
     },
     {
       "duration": -1,
@@ -5138,7 +5138,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:03.807678Z"
+      "last_checked": "2026-12-23T22:44:42.045866Z"
     },
     {
       "duration": -1,
@@ -5149,7 +5149,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:03.291161Z"
+      "last_checked": "2026-12-23T22:44:41.538734Z"
     },
     {
       "duration": -1,
@@ -5160,7 +5160,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:07.422120Z"
+      "last_checked": "2026-12-23T22:44:45.600177Z"
     },
     {
       "duration": -1,
@@ -5171,7 +5171,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:04.850332Z"
+      "last_checked": "2026-12-23T22:44:43.063849Z"
     },
     {
       "duration": -1,
@@ -5182,7 +5182,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:04.328581Z"
+      "last_checked": "2026-12-23T22:44:42.556718Z"
     },
     {
       "duration": -1,
@@ -5193,7 +5193,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:07.949064Z"
+      "last_checked": "2026-12-23T22:44:46.107561Z"
     },
     {
       "duration": -1,
@@ -5204,7 +5204,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:05.885022Z"
+      "last_checked": "2026-12-23T22:44:44.078855Z"
     },
     {
       "duration": -1,
@@ -5215,7 +5215,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:05.372000Z"
+      "last_checked": "2026-12-23T22:44:43.572059Z"
     },
     {
       "duration": -1,
@@ -5226,7 +5226,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:08.469098Z"
+      "last_checked": "2026-12-23T22:44:46.618529Z"
     },
     {
       "duration": -1,
@@ -5237,7 +5237,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:06.907228Z"
+      "last_checked": "2026-12-23T22:44:45.094369Z"
     },
     {
       "duration": -1,
@@ -5248,7 +5248,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:06.397389Z"
+      "last_checked": "2026-12-23T22:44:44.586689Z"
     },
     {
       "duration": -1,
@@ -5259,7 +5259,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:09.524488Z"
+      "last_checked": "2026-12-23T22:44:47.632378Z"
     },
     {
       "duration": -1,
@@ -5270,7 +5270,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:08.986489Z"
+      "last_checked": "2026-12-23T22:44:47.125179Z"
     },
     {
       "duration": -1,
@@ -5281,7 +5281,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:08.469241Z"
+      "last_checked": "2026-12-23T22:44:46.618581Z"
     },
     {
       "duration": -1,
@@ -5292,7 +5292,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:10.051685Z"
+      "last_checked": "2026-12-23T22:44:48.139584Z"
     },
     {
       "duration": -1,
@@ -5303,7 +5303,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:10.051443Z"
+      "last_checked": "2026-12-23T22:44:48.139697Z"
     },
     {
       "duration": -1,
@@ -5314,7 +5314,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:09.524398Z"
+      "last_checked": "2026-12-23T22:44:47.632481Z"
     },
     {
       "duration": -1,
@@ -5325,7 +5325,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:01.222859Z"
+      "last_checked": "2026-12-23T22:44:39.513416Z"
     },
     {
       "duration": -1,
@@ -5336,7 +5336,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:52.371668Z"
+      "last_checked": "2026-12-23T22:44:30.871148Z"
     },
     {
       "duration": -1,
@@ -5347,7 +5347,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:51.850065Z"
+      "last_checked": "2026-12-23T22:44:30.363715Z"
     },
     {
       "duration": -1,
@@ -5358,7 +5358,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:01.738687Z"
+      "last_checked": "2026-12-23T22:44:40.020523Z"
     },
     {
       "duration": -1,
@@ -5369,7 +5369,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:53.397189Z"
+      "last_checked": "2026-12-23T22:44:31.888226Z"
     },
     {
       "duration": -1,
@@ -5380,7 +5380,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:52.882621Z"
+      "last_checked": "2026-12-23T22:44:31.379219Z"
     },
     {
       "duration": -1,
@@ -5391,7 +5391,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:02.260147Z"
+      "last_checked": "2026-12-23T22:44:40.526193Z"
     },
     {
       "duration": -1,
@@ -5402,7 +5402,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:54.450668Z"
+      "last_checked": "2026-12-23T22:44:32.902794Z"
     },
     {
       "duration": -1,
@@ -5413,7 +5413,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:53.916660Z"
+      "last_checked": "2026-12-23T22:44:32.394221Z"
     },
     {
       "duration": -1,
@@ -5424,7 +5424,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:02.774312Z"
+      "last_checked": "2026-12-23T22:44:41.032639Z"
     },
     {
       "duration": -1,
@@ -5435,7 +5435,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:55.479528Z"
+      "last_checked": "2026-12-23T22:44:33.924918Z"
     },
     {
       "duration": -1,
@@ -5446,7 +5446,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:54.964475Z"
+      "last_checked": "2026-12-23T22:44:33.411296Z"
     },
     {
       "duration": -1,
@@ -5457,7 +5457,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:03.291372Z"
+      "last_checked": "2026-12-23T22:44:41.538920Z"
     },
     {
       "duration": -1,
@@ -5468,7 +5468,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:56.509855Z"
+      "last_checked": "2026-12-23T22:44:34.940212Z"
     },
     {
       "duration": -1,
@@ -5479,7 +5479,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:32:55.994520Z"
+      "last_checked": "2026-12-23T22:44:34.433252Z"
     },
     {
       "duration": -1,
@@ -5490,7 +5490,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:05.372244Z"
+      "last_checked": "2026-12-23T22:44:43.572232Z"
     },
     {
       "duration": -1,
@@ -5501,7 +5501,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:00.694340Z"
+      "last_checked": "2026-12-23T22:44:39.004542Z"
     },
     {
       "duration": -1,
@@ -5512,7 +5512,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:00.165568Z"
+      "last_checked": "2026-12-23T22:44:38.496580Z"
     },
     {
       "duration": -1,
@@ -5523,7 +5523,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:08.986355Z"
+      "last_checked": "2026-12-23T22:44:47.124942Z"
     },
     {
       "duration": -1,
@@ -5534,7 +5534,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:07.949208Z"
+      "last_checked": "2026-12-23T22:44:46.107652Z"
     },
     {
       "duration": -1,
@@ -5545,7 +5545,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:07.422332Z"
+      "last_checked": "2026-12-23T22:44:45.600258Z"
     },
     {
       "duration": -1,
@@ -5556,7 +5556,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:11.644861Z"
+      "last_checked": "2026-12-23T22:44:49.661085Z"
     },
     {
       "duration": -1,
@@ -5567,7 +5567,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:13.186941Z"
+      "last_checked": "2026-12-23T22:44:51.183827Z"
     },
     {
       "duration": -1,
@@ -5578,7 +5578,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:12.666642Z"
+      "last_checked": "2026-12-23T22:44:50.677272Z"
     },
     {
       "duration": -1,
@@ -5589,7 +5589,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:10.582135Z"
+      "last_checked": "2026-12-23T22:44:48.647508Z"
     },
     {
       "duration": -1,
@@ -5600,7 +5600,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:11.116465Z"
+      "last_checked": "2026-12-23T22:44:49.155245Z"
     },
     {
       "duration": -1,
@@ -5611,7 +5611,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:10.582230Z"
+      "last_checked": "2026-12-23T22:44:48.647963Z"
     },
     {
       "duration": -1,
@@ -5622,7 +5622,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:11.116546Z"
+      "last_checked": "2026-12-23T22:44:49.155151Z"
     },
     {
       "duration": -1,
@@ -5633,7 +5633,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:12.156148Z"
+      "last_checked": "2026-12-23T22:44:50.170387Z"
     },
     {
       "duration": -1,
@@ -5644,7 +5644,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:11.644747Z"
+      "last_checked": "2026-12-23T22:44:49.661267Z"
     },
     {
       "duration": -1,
@@ -5655,7 +5655,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:12.156068Z"
+      "last_checked": "2026-12-23T22:44:50.170493Z"
     },
     {
       "duration": -1,
@@ -5666,7 +5666,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:14.221337Z"
+      "last_checked": "2026-12-23T22:44:52.199094Z"
     },
     {
       "duration": -1,
@@ -5677,7 +5677,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:13.709063Z"
+      "last_checked": "2026-12-23T22:44:51.690718Z"
     },
     {
       "duration": -1,
@@ -5688,7 +5688,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:12.666541Z"
+      "last_checked": "2026-12-23T22:44:50.677182Z"
     },
     {
       "duration": -1,
@@ -5699,7 +5699,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:15.246856Z"
+      "last_checked": "2026-12-23T22:44:53.213919Z"
     },
     {
       "duration": -1,
@@ -5710,7 +5710,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:14.732846Z"
+      "last_checked": "2026-12-23T22:44:52.705691Z"
     },
     {
       "duration": -1,
@@ -5721,7 +5721,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:13.186789Z"
+      "last_checked": "2026-12-23T22:44:51.183746Z"
     },
     {
       "duration": -1,
@@ -5732,7 +5732,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:16.284338Z"
+      "last_checked": "2026-12-23T22:44:54.228093Z"
     },
     {
       "duration": -1,
@@ -5743,7 +5743,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:15.769590Z"
+      "last_checked": "2026-12-23T22:44:53.719343Z"
     },
     {
       "duration": -1,
@@ -5754,7 +5754,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:13.708833Z"
+      "last_checked": "2026-12-23T22:44:51.690541Z"
     },
     {
       "duration": -1,
@@ -5765,7 +5765,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:17.308101Z"
+      "last_checked": "2026-12-23T22:44:55.243158Z"
     },
     {
       "duration": -1,
@@ -5776,7 +5776,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:16.794002Z"
+      "last_checked": "2026-12-23T22:44:54.735981Z"
     },
     {
       "duration": -1,
@@ -5787,7 +5787,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:14.221245Z"
+      "last_checked": "2026-12-23T22:44:52.198980Z"
     },
     {
       "duration": -1,
@@ -5798,7 +5798,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:18.355429Z"
+      "last_checked": "2026-12-23T22:44:56.259225Z"
     },
     {
       "duration": -1,
@@ -5809,7 +5809,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:17.841492Z"
+      "last_checked": "2026-12-23T22:44:55.750573Z"
     },
     {
       "duration": -1,
@@ -5820,7 +5820,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:05.884947Z"
+      "last_checked": "2026-12-23T22:44:44.079295Z"
     },
     {
       "duration": -1,
@@ -5831,7 +5831,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:01.738606Z"
+      "last_checked": "2026-12-23T22:44:40.020294Z"
     },
     {
       "duration": -1,
@@ -5842,7 +5842,7 @@
       "logo": "",
       "group": "Live",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:01.223007Z"
+      "last_checked": "2026-12-23T22:44:39.513201Z"
     },
     {
       "duration": -1,
@@ -5853,7 +5853,7 @@
       "logo": "",
       "group": "NBA",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:23.567776Z"
+      "last_checked": "2026-12-23T22:45:01.334569Z"
     },
     {
       "duration": -1,
@@ -5864,7 +5864,7 @@
       "logo": "",
       "group": "NBA",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:15.769430Z"
+      "last_checked": "2026-12-23T22:44:53.719159Z"
     },
     {
       "duration": -1,
@@ -5875,7 +5875,7 @@
       "logo": "",
       "group": "NBA",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:17.841772Z"
+      "last_checked": "2026-12-23T22:44:55.750474Z"
     },
     {
       "duration": -1,
@@ -5886,7 +5886,7 @@
       "logo": "",
       "group": "NBA",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:22.526312Z"
+      "last_checked": "2026-12-23T22:45:00.318424Z"
     },
     {
       "duration": -1,
@@ -5897,7 +5897,7 @@
       "logo": "",
       "group": "NBA",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:22.011797Z"
+      "last_checked": "2026-12-23T22:44:59.811081Z"
     },
     {
       "duration": -1,
@@ -5908,7 +5908,7 @@
       "logo": "",
       "group": "NBA",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:18.355340Z"
+      "last_checked": "2026-12-23T22:44:56.259033Z"
     },
     {
       "duration": -1,
@@ -5919,7 +5919,7 @@
       "logo": "",
       "group": "NBA",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:19.409170Z"
+      "last_checked": "2026-12-23T22:44:57.270764Z"
     },
     {
       "duration": -1,
@@ -5930,7 +5930,7 @@
       "logo": "",
       "group": "NBA",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:24.592842Z"
+      "last_checked": "2026-12-23T22:45:02.348644Z"
     },
     {
       "duration": -1,
@@ -5941,7 +5941,7 @@
       "logo": "",
       "group": "NBA",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:25.119668Z"
+      "last_checked": "2026-12-23T22:45:02.855372Z"
     },
     {
       "duration": -1,
@@ -5952,7 +5952,7 @@
       "logo": "",
       "group": "NCAAF",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:16.284480Z"
+      "last_checked": "2026-12-23T22:44:54.227921Z"
     },
     {
       "duration": -1,
@@ -5963,7 +5963,7 @@
       "logo": "",
       "group": "NCAAF",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:14.733296Z"
+      "last_checked": "2026-12-23T22:44:52.705774Z"
     },
     {
       "duration": -1,
@@ -5974,7 +5974,7 @@
       "logo": "",
       "group": "NCAAF",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:23.049989Z"
+      "last_checked": "2026-12-23T22:45:00.824245Z"
     },
     {
       "duration": -1,
@@ -5985,7 +5985,7 @@
       "logo": "",
       "group": "NCAAF",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:16.793723Z"
+      "last_checked": "2026-12-23T22:44:54.736067Z"
     },
     {
       "duration": -1,
@@ -5996,7 +5996,7 @@
       "logo": "",
       "group": "NCAAF",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:18.887879Z"
+      "last_checked": "2026-12-23T22:44:56.765430Z"
     },
     {
       "duration": -1,
@@ -6007,7 +6007,7 @@
       "logo": "",
       "group": "NHL",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:26.157651Z"
+      "last_checked": "2026-12-23T22:45:03.869087Z"
     },
     {
       "duration": -1,
@@ -6018,7 +6018,7 @@
       "logo": "",
       "group": "NHL",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:24.082279Z"
+      "last_checked": "2026-12-23T22:45:01.841918Z"
     },
     {
       "duration": -1,
@@ -6029,7 +6029,7 @@
       "logo": "",
       "group": "NHL",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:19.934507Z"
+      "last_checked": "2026-12-23T22:44:57.776469Z"
     },
     {
       "duration": -1,
@@ -6040,7 +6040,7 @@
       "logo": "",
       "group": "NHL",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:17.307876Z"
+      "last_checked": "2026-12-23T22:44:55.242991Z"
     },
     {
       "duration": -1,
@@ -6051,7 +6051,7 @@
       "logo": "",
       "group": "NHL",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:21.492098Z"
+      "last_checked": "2026-12-23T22:44:59.302367Z"
     },
     {
       "duration": -1,
@@ -6062,7 +6062,7 @@
       "logo": "",
       "group": "NHL",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:15.246943Z"
+      "last_checked": "2026-12-23T22:44:53.214102Z"
     },
     {
       "duration": -1,
@@ -6073,7 +6073,7 @@
       "logo": "",
       "group": "NHL",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:26.674894Z"
+      "last_checked": "2026-12-23T22:45:04.377227Z"
     },
     {
       "duration": -1,
@@ -6084,7 +6084,7 @@
       "logo": "",
       "group": "NHL",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:25.640598Z"
+      "last_checked": "2026-12-23T22:45:03.362608Z"
     },
     {
       "duration": -1,
@@ -6095,7 +6095,7 @@
       "logo": "",
       "group": "NHL",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:20.444355Z"
+      "last_checked": "2026-12-23T22:44:58.282404Z"
     },
     {
       "duration": -1,
@@ -6106,7 +6106,7 @@
       "logo": "",
       "group": "NHL",
       "status": "connection_error",
-      "last_checked": "2026-12-23T05:33:20.968224Z"
+      "last_checked": "2026-12-23T22:44:58.788543Z"
     }
   ]
 }
